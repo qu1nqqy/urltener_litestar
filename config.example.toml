@@ -1,0 +1,15 @@
+[app]
+host = "0.0.0.0"
+port = 8000
+title = "UrlShortener"
+version = "0.0.1"
+reload = false
+docs_path = "/docs"
+
+[database]
+host = "postgres.qu1nqqy.ru"
+port = 5432
+username = "qu1nqqy"
+password = "dtf4-YX2810-02"
+database = "urls"
+echo = false
